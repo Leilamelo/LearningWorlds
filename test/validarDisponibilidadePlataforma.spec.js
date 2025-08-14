@@ -15,7 +15,7 @@ describe('VerificarIndisponibilidade', function () {
   })
   it('VerificarIndisponibilidade', async function () {
     await driver.get("https://iterasys.learnworlds.com/")
-    await driver.manage().window().setRect(1136, 1020)
+    await driver.manage().window().maximize(); // Maximiza a janela
     {
       const element = await driver.findElement(By.css("#menuItem6 > .lw-topbar-option-link-lbl"))
       await driver.executeScript("window.scrollBy(0, 1000);");

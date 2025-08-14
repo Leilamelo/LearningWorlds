@@ -1,0 +1,42 @@
+#### Caso de Teste – Data Driven
+Atende a qual persona? Todos
+ID: CT-DD-001
+Título: Verificar se a plataforma LearningWorlds está disponível
+Descrição: Este teste verifica se a página principal do site da LearningWorlds pode ser acessada em diferentes horários e dispositivos simulados.
+Risco analisado: Plataforma fora do ar
+Objetivo: Garantir que o site esteja disponível em diferentes cenários de acesso.
+Pré-condições: Acesso à internet; navegador instalado.
+Passos:
+1. Acessar a URL: https://iterasys.learnworlds.com/
+2. Verificar se a página carrega com sucesso.
+3. Validar se elementos visíveis (logo, botão de login, lista de cursos) são carregados corretamente.
+Dados de Entrada (Data Driven):
+Nº	Navegador / Dispositivo	Horário de Acesso	Página testada
+1	Chrome (desktop) / Windows 11	22:00	/home page
+2	Chrome (desktop) / Windows 11	22:00	/courses
+3	Edge / Windows 11	23:00	/home page
+4	Edge / Windows 11	23:00	/courses
+Resultado Esperado:
+A página deve carregar em no máximo 3 segundos, exibindo o conteúdo corretamente (logo, menu, cursos).
+Resultado Obtido:
+Durante os testes, a página carregou dentro do tempo esperado e o conteúdo foi exibido corretamente. Nenhuma indisponibilidade ou falha de carregamento foi identificada.
+Status:
+Aprovado
+
+
+
+#### Critério de Aceitação – Formato Gherkin
+Atende a qual persona? Todos
+Funcionalidade: Histórico de cursos matriculados
+Como aluno(a) da plataforma LearnWorlds
+Quero visualizar corretamente os cursos em que estou matriculado(a).
+Para que eu possa retomar meu aprendizado de onde parei e acompanhar meu progresso.
+Cenário Positivo – Cursos com progresso visível
+Dado que estou logado na plataforma
+E acesso a aba "Courses"
+E seleciono o filtro "Meu"
+Quando a lista de cursos for carregada
+E tão o sistema deve exibir os cursos em que estou matriculado
+E deve mostrar corretamente a porcentagem de conclusão de cada curso
+E os cursos devem ser ordenados do maior para o menor progresso
+E os cursos ainda não iniciados devem aparecer por último
